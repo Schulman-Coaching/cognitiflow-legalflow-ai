@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegalFlow AI - Email Assistant for NY Law Firms | Save 3+ Hours Daily</title>
+    <meta name="description" content="AI-powered email assistant designed for New York attorneys. Draft responses, extract tasks, ensure compliance. Save 15-25 billable hours weekly.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .roi-highlight {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-900">⚖️ LegalFlow AI</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-blue-900 font-medium">Features</a>
+                    <a href="#roi" class="text-gray-700 hover:text-blue-900 font-medium">ROI Calculator</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-blue-900 font-medium">Pricing</a>
+                    <a href="#demo" class="text-gray-700 hover:text-blue-900 font-medium">Demo</a>
+                </div>
+                <div>
+                    <a href="#trial" class="bg-blue-900 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Stop Spending $4,000/Day on Email Responses
+                    </h1>
+                    <p class="text-xl mb-8 text-blue-100">
+                        LegalFlow AI is the intelligent email assistant built exclusively for New York attorneys. Draft responses, extract tasks, ensure compliance—all while maintaining professional judgment.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="#trial" class="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition text-center">
+                            Start 30-Day Free Trial
+                        </a>
+                        <a href="#demo" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-900 transition text-center">
+                            Watch 2-Min Demo
+                        </a>
+                    </div>
+                    <div class="flex items-center space-x-6 text-sm">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            No credit card required
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            Setup in 10 minutes
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20">
+                        <div class="bg-white rounded-lg p-6 shadow-2xl">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center text-white font-bold mr-3">
+                                    JD
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Client Email Received</p>
+                                    <p class="text-sm text-gray-500">2 minutes ago</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 mb-4 text-sm italic">"What's the status of my case?"</p>
+                            <div class="border-t pt-4">
+                                <p class="text-xs text-gray-500 mb-2">✨ AI-Generated Response:</p>
+                                <p class="text-sm text-gray-800">"Dear [Client Name], Your case is proceeding as scheduled. We filed the motion last week and are awaiting the court's response..."</p>
+                                <div class="flex space-x-2 mt-4">
+                                    <button class="bg-blue-900 text-white px-4 py-2 rounded text-sm font-semibold">Send</button>
+                                    <button class="border border-gray-300 px-4 py-2 rounded text-sm">Edit</button>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center text-white/80 mt-4 text-sm">⏱️ Saved 12 minutes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="stat-number text-blue-900">3-5</div>
+                    <p class="text-gray-600 mt-2 font-semibold">Hours saved daily per attorney</p>
+                </div>
+                <div>
+                    <div class="stat-number text-blue-900">15-25%</div>
+                    <p class="text-gray-600 mt-2 font-semibold">Increase in billable hours</p>
+                </div>
+                <div>
+                    <div class="stat-number text-blue-900">87x</div>
+                    <p class="text-gray-600 mt-2 font-semibold">Average ROI for firms</p>
+                </div>
+                <div>
+                    <div class="stat-number text-blue-900">95%</div>
+                    <p class="text-gray-600 mt-2 font-semibold">Attorney satisfaction rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">The $150,000 Annual Problem</h2>
+                <p class="text-xl text-gray-600">
+                    New York attorneys spend 3-5 hours daily on routine email responses. At $400/hour billing rates, that's $4,000 in lost opportunity per day—or $880,000 annually per attorney.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-r-lg">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">❌ The Old Way</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Manually respond to every client email</li>
+                        <li>• Repeat same updates dozens of times</li>
+                        <li>• Forget to extract tasks and deadlines</li>
+                        <li>• Delay responses during busy periods</li>
+                        <li>• Burn out from inbox overload</li>
+                    </ul>
+                </div>
+                <div class="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-r-lg">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">⚠️ The Cost</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• $150,000 opportunity cost/attorney/year</li>
+                        <li>• Unhappy clients due to slow responses</li>
+                        <li>• Attorney burnout and turnover</li>
+                        <li>• Missed deadlines from overlooked emails</li>
+                        <li>• Can't scale without hiring more associates</li>
+                    </ul>
+                </div>
+                <div class="bg-green-50 border-l-4 border-green-500 p-6 rounded-r-lg">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">✅ With LegalFlow AI</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• AI drafts responses in seconds</li>
+                        <li>• Attorney reviews and sends (or edits)</li>
+                        <li>• Auto-extract tasks and deadlines</li>
+                        <li>• Respond in minutes, not hours</li>
+                        <li>• Focus on high-value legal work</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Built for Attorneys, By Legal Tech Experts</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Unlike generic AI tools, LegalFlow understands legal context, compliance requirements, and the NY legal market.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">✍️</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Legal-Specific Response Generation</h3>
+                    <p class="text-gray-600 mb-4">
+                        AI drafts client updates, opposing counsel letters, court correspondence—all with appropriate legal tone and terminology.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ Case status updates</li>
+                        <li>✓ Court date notifications</li>
+                        <li>✓ Document request responses</li>
+                        <li>✓ Fee explanation templates</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">⚖️</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Compliance & Conflict Checking</h3>
+                    <p class="text-gray-600 mb-4">
+                        Automatically scan emails for conflicts, deadlines, and compliance issues before sending.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ Conflict database scanning</li>
+                        <li>✓ Statute of limitations alerts</li>
+                        <li>✓ Ethical wall enforcement</li>
+                        <li>✓ NY Rules compliance</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">✅</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Intelligent Task Extraction</h3>
+                    <p class="text-gray-600 mb-4">
+                        Never miss a deadline. AI extracts action items, court dates, and client commitments from emails.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ Court filing deadlines</li>
+                        <li>✓ Discovery responses due</li>
+                        <li>✓ Client deliverables</li>
+                        <li>✓ Deposition scheduling</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">📊</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Matter Management Integration</h3>
+                    <p class="text-gray-600 mb-4">
+                        Seamlessly integrates with Clio, MyCase, and other practice management systems.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ Auto-link emails to matters</li>
+                        <li>✓ Generate billable time entries</li>
+                        <li>✓ Client-matter tagging</li>
+                        <li>✓ Document assembly triggers</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">🔒</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Bank-Level Security</h3>
+                    <p class="text-gray-600 mb-4">
+                        SOC 2 Type II certified. Attorney-client privilege protection. US-only data residency.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ End-to-end encryption</li>
+                        <li>✓ HIPAA compliant</li>
+                        <li>✓ Audit logging</li>
+                        <li>✓ Attorney oversight required</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-3xl">📈</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Client Communication Analytics</h3>
+                    <p class="text-gray-600 mb-4">
+                        Track response times, workload distribution, and client satisfaction indicators.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✓ Response time by client/matter</li>
+                        <li>✓ Email volume analysis</li>
+                        <li>✓ Workload distribution</li>
+                        <li>✓ Billing opportunity ID</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator -->
+    <section id="roi" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Calculate Your Savings</h2>
+                <p class="text-xl text-gray-600">See how much time and money LegalFlow AI can save your firm</p>
+            </div>
+
+            <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 shadow-xl">
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Number of Attorneys</label>
+                        <input type="number" id="numAttorneys" value="10" min="1"
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Hourly Billing Rate ($)</label>
+                        <input type="number" id="billingRate" value="400" min="100" step="50"
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Hours Saved Per Day (Per Attorney)</label>
+                        <input type="number" id="hoursSaved" value="3" min="1" max="8" step="0.5"
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Business Days Per Month</label>
+                        <input type="number" id="businessDays" value="22" min="15" max="25"
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                </div>
+
+                <button onclick="calculateROI()"
+                        class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-800 transition mb-8">
+                    Calculate My Savings
+                </button>
+
+                <div id="roiResults" class="hidden">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-white rounded-lg p-6 text-center shadow-md">
+                            <p class="text-sm text-gray-600 mb-2">Daily Value</p>
+                            <p id="dailyValue" class="text-3xl font-bold text-green-600">$12,000</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-6 text-center shadow-md">
+                            <p class="text-sm text-gray-600 mb-2">Monthly Value</p>
+                            <p id="monthlyValue" class="text-3xl font-bold text-green-600">$264,000</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-6 text-center shadow-md">
+                            <p class="text-sm text-gray-600 mb-2">Annual Value</p>
+                            <p id="annualValue" class="text-3xl font-bold text-green-600">$3.2M</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 bg-green-900 text-white rounded-lg p-6 text-center">
+                        <p class="text-sm mb-2">Estimated LegalFlow AI Cost</p>
+                        <p id="productCost" class="text-2xl font-bold mb-2">$3,000/month</p>
+                        <p class="text-sm mb-4">Your ROI: <span id="roiMultiple" class="text-3xl font-bold">88x</span></p>
+                        <a href="#trial" class="inline-block bg-white text-green-900 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+                            Start Free Trial →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-xl text-gray-600">Choose the plan that fits your firm. No hidden fees.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Solo Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border-2 border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Solo</h3>
+                    <p class="text-gray-600 mb-6">For individual practitioners</p>
+                    <div class="mb-6">
+                        <span class="text-5xl font-bold text-gray-900">$149</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>1 attorney</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>500 AI responses/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Email summarization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Task extraction</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Email support</span>
+                        </li>
+                    </ul>
+                    <a href="#trial" class="block w-full bg-gray-900 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+
+                <!-- Professional Plan (Most Popular) -->
+                <div class="bg-blue-900 text-white rounded-2xl p-8 shadow-2xl border-4 border-blue-600 transform scale-105">
+                    <div class="bg-blue-600 text-white text-sm font-bold px-3 py-1 rounded-full inline-block mb-4">
+                        MOST POPULAR
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Professional</h3>
+                    <p class="text-blue-100 mb-6">For growing firms</p>
+                    <div class="mb-6">
+                        <span class="text-5xl font-bold">$299</span>
+                        <span class="text-blue-100">/attorney/month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>5+ attorneys</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span><strong>Unlimited</strong> AI responses</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>All core features</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Practice mgmt integration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Analytics dashboard</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Phone + email support</span>
+                        </li>
+                    </ul>
+                    <a href="#trial" class="block w-full bg-white text-blue-900 text-center py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border-2 border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Enterprise</h3>
+                    <p class="text-gray-600 mb-6">For large firms</p>
+                    <div class="mb-6">
+                        <span class="text-3xl font-bold text-gray-900">Custom</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>25+ attorneys</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Custom AI training</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>Dedicated account manager</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>On-premise option</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>24/7 priority support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                            </svg>
+                            <span>SLA guarantee</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-gray-900 text-white text-center py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+                        Contact Sales
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-gray-600">All plans include 30-day free trial • No credit card required • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="trial" class="gradient-bg text-white py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Save 3+ Hours Daily?</h2>
+            <p class="text-xl mb-8 text-blue-100">
+                Join 200+ NY law firms using LegalFlow AI to increase billable hours and reduce inbox stress.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                <input type="email" placeholder="Enter your work email"
+                       class="px-6 py-4 rounded-lg text-gray-900 w-full sm:w-96 focus:ring-2 focus:ring-blue-300 focus:outline-none">
+                <button class="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition whitespace-nowrap w-full sm:w-auto">
+                    Start Free Trial →
+                </button>
+            </div>
+            <p class="text-sm text-blue-100">
+                ✓ 30-day free trial &nbsp;•&nbsp; ✓ No credit card required &nbsp;•&nbsp; ✓ Setup in 10 minutes
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">⚖️ LegalFlow AI</h3>
+                    <p class="text-gray-400 text-sm">
+                        The intelligent email assistant built exclusively for New York attorneys.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#features" class="hover:text-white">Features</a></li>
+                        <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#demo" class="hover:text-white">Demo</a></li>
+                        <li><a href="#" class="hover:text-white">Integrations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white">About</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2026 LegalFlow AI. All rights reserved. Built for New York attorneys.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function calculateROI() {
+            const numAttorneys = parseInt(document.getElementById('numAttorneys').value);
+            const billingRate = parseInt(document.getElementById('billingRate').value);
+            const hoursSaved = parseFloat(document.getElementById('hoursSaved').value);
+            const businessDays = parseInt(document.getElementById('businessDays').value);
+
+            // Calculate values
+            const dailyValue = numAttorneys * hoursSaved * billingRate;
+            const monthlyValue = dailyValue * businessDays;
+            const annualValue = monthlyValue * 12;
+
+            // Calculate product cost (Professional plan at $299/attorney)
+            const productCost = numAttorneys * 299;
+
+            // Calculate ROI multiple
+            const roiMultiple = Math.round(monthlyValue / productCost);
+
+            // Format currency
+            const formatter = new Intl.NumberFormat('en-US', {
+                style: 'currency',
+                currency: 'USD',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0,
+            });
+
+            // Update display
+            document.getElementById('dailyValue').textContent = formatter.format(dailyValue);
+            document.getElementById('monthlyValue').textContent = formatter.format(monthlyValue);
+            document.getElementById('annualValue').textContent = formatter.format(annualValue);
+            document.getElementById('productCost').textContent = formatter.format(productCost) + '/month';
+            document.getElementById('roiMultiple').textContent = roiMultiple + 'x';
+
+            // Show results
+            document.getElementById('roiResults').classList.remove('hidden');
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
